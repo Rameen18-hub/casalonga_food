@@ -1,0 +1,8 @@
+{
+  "_comment": "Externalized parser vocabulary. Audit finding addressed: 'parser's keyword vocabulary is hardcoded directly in Python ... adding support for a new vendor's invoice format requires a code change and redeploy rather than a data update.' Add new vendor terminology here — no code change or redeploy needed, the app reads this file at startup.",
+  "vendor_keywords": ["vendor", "fornitore", "venditore", "ragione sociale", "supplier", "mittente", "da:"],
+  "date_keywords": ["invoice date", "data fattura", "data", "date", "data emissione"],
+  "invoice_no_keywords": ["invoice no", "invoice number", "invoice #", "fattura n", "n. fattura", "numero fattura", "n\u00b0", "nr.", "order number", "order no", "po number", "reference number"],
+  "total_keywords": ["total", "totale", "totale fattura", "importo totale", "grand total", "totale documento", "totale da pagare", "amount due", "balance due"],
+  "subtotal_markers": ["subtotal", "sub-total", "sub total", "imponibile"]
+}
